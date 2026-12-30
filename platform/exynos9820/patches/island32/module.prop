@@ -1,0 +1,4 @@
+id=island32
+name=32-bit island for a 64-bit-only donor
+author=MinsOS
+description=Installs the pinned ARM32 runtime prebuilts required by stock Exynos 9820 vendor HALs on a 64-bit-only donor.

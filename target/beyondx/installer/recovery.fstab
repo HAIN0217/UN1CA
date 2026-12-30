@@ -1,0 +1,11 @@
+# Galaxy S10 5G (beyondx) - non-dynamic partitions, names from stock BEYONDX_KOR_SINGLE.pit / fstab.exynos9820
+/dev/block/by-name/system	/system	erofs	ro	defaults
+/dev/block/by-name/vendor	/vendor	erofs	ro	defaults
+/dev/block/by-name/product	/product	erofs	ro	defaults
+/dev/block/by-name/boot	/boot	emmc	defaults	recoveryonly
+/dev/block/by-name/recovery	/recovery	emmc	defaults	recoveryonly
+/dev/block/by-name/dtb	/dt	emmc	defaults	recoveryonly
+/dev/block/by-name/dtbo	/dtbo	emmc	defaults	recoveryonly
+/dev/block/by-name/vbmeta	/vbmeta	emmc	defaults	recoveryonly
+/dev/block/by-name/cache	/cache	ext4	defaults	recoveryonly
+/dev/block/by-name/userdata	/data	ext4	defaults	recoveryonly

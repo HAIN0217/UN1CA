@@ -1,0 +1,4 @@
+id=kernel
+name=beyond1lte kernel
+author=mirvora,ExtremeXT,HN0217
+description=Galaxy S10 (beyond1lte) kernel built from mirvora/oneui9-exynos9820-kernel-bakasu (build.sh -m beyond1lte)

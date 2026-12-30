@@ -16,6 +16,15 @@
   <a href="https://t.me/unicarom">💬 Telegram</a>
 </p>
 
+# Galaxy S10 / S10+ / S10 5G (Exynos)
+This branch adds `beyond1lte` (SM-G973N), `beyond2lte` (SM-G975N) and `beyondx` (SM-G977N).
+
+- Kernel source (GPL-2.0), including the T-DMB module: https://github.com/HAIN0217/oneui9-exynos9820-kernel-bakasu/tree/beyond
+- Kernel upstream: https://github.com/mirvora/oneui9-exynos9820-kernel-bakasu
+- KernelSU manager source (GPL-3.0): https://github.com/tiann/KernelSU
+- `platform/exynos9820` and the three targets come from [ArtisanROM](https://github.com/ArtisanROM-archive/ArtisanROM_old/tree/sixteen-old) (GPL-3.0), commit `5638a7f`.
+- Samsung binaries are not included here. To build, take the missing files in `platform/exynos9820` and `prebuilts/samsung` (`a26xxx`, `b0sxxx`, `p3sxxx`, `r9sxxx`) from that same ArtisanROM commit.
+
 # What is UN1CA?
 UN1CA is a work-in-progress custom firmware for Samsung Galaxy devices, designed to provide a refined, optimized and more rich One UI experience.
 It is based on the latest and greatest iteration of Samsung's UX and it integrates numerous improvements, optimizations and exclusive features.

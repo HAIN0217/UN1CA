@@ -1,0 +1,4 @@
+id=kernel
+name=beyondx kernel
+author=mirvora,ExtremeXT,HN0217
+description=Galaxy S10 5G (beyondx) kernel built from mirvora/oneui9-exynos9820-kernel-bakasu (build.sh -m beyondx)

@@ -227,7 +227,10 @@ if [ ! -d "$WORK_DIR/vendor/saiv/image_understanding/db/sce_detector" ] || \
     if [ "$SOURCE_PLATFORM_SDK_VERSION" -ge "37" ]; then
         SCE_FIRMWARE="$TARGET_FIRMWARE"
     fi
-    ADD_TO_WORK_DIR "$SCE_FIRMWARE" "vendor" "saiv/image_understanding/db/sce_detector/sce_detector_cnn.tflite" 0 0 644 "u:object_r:vendor_snap_file:s0"
+    # beyondx (Android 12 vendor) has no sce_detector: skip when the firmware lacks it
+    if [ -e "$FW_DIR/$(cut -d "/" -f 1 <<< "$SCE_FIRMWARE")_$(cut -d "/" -f 2 <<< "$SCE_FIRMWARE")/vendor/saiv/image_understanding/db/sce_detector/sce_detector_cnn.tflite" ]; then
+        ADD_TO_WORK_DIR "$SCE_FIRMWARE" "vendor" "saiv/image_understanding/db/sce_detector/sce_detector_cnn.tflite" 0 0 644 "u:object_r:vendor_snap_file:s0"
+    fi
     unset SCE_FIRMWARE
 fi
 
