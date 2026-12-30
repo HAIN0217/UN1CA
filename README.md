@@ -40,7 +40,7 @@ Any form of contribution, suggestions, bug report or feature request for the pro
 - Based on the latest stable Galaxy S26 firmware
 - EROFS powered
 - Galaxy ZFold8 Unltra sounds included
-- Galaxy Note 20 Wallpaper
+- Galaxy S10 serise Wallpaper
 - Galaxy AI support
   - Audio eraser
   - Browsing assist
@@ -115,7 +115,7 @@ A special thanks goes to the following for their invaluable contributions in no 
 - **[Fede2782](https://github.com/Fede2782)** for his contributions and help with Exynos/MTK support
 - **[iDrinkCoffee](https://github.com/iDrinkCoffee-TG)** and **[RisenID](https://github.com/RisenID)** for their support
 - **[LineageOS Team](https://www.lineageos.org/)** for their original [OTA updater implementation]
-- **HamNong** Without his support, the creation of this custom UN1CA-based build would not have been possible. He not only provided the essential equipment but also offered unwavering encouragement and continuous support throughout the development process.
+- **HamNong Elec soft E&G** Without his support, the creation of this custom UN1CA-based build would not have been possible. He not only provided the essential equipment but also offered unwavering encouragement and continuous support throughout the development process.
 -
 -
 - (https://github.com/LineageOS/android_packages_apps_Updater)
